@@ -1,23 +1,23 @@
 {
     "model_name": "logreg",
-    "accuracy": 0.8741007194244604,
+    "accuracy": 0.8765432098765432,
     "all_models": {
-        "logreg": 0.8741007194244604,
-        "xgb": 0.8705035971223022,
-        "svm": 0.8710174717368961
+        "logreg": 0.8765432098765432,
+        "xgb": 0.8739711934156379,
+        "svm": 0.8713991769547325
     },
     "vectorizer": "tfidf",
     "num_features": 5000,
-    "dataset_size": 9727,
+    "dataset_size": 9720,
     "classes": [
         "negatif",
         "netral",
         "positif"
     ],
     "sample_counts": {
-        "positif": 8189,
-        "negatif": 1105,
-        "netral": 433
+        "positif": 8181,
+        "negatif": 1104,
+        "netral": 435
     },
-    "trained_at": "2026-12-21 07:02:06"
+    "trained_at": "2026-12-28 07:53:55"
 }
